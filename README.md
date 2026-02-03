@@ -72,3 +72,4 @@ dart run package_rename --path="package_rename_config.yaml"
 
 # flutter_riverpod_template
 # flutter_riverpod_template
+# flutter_riverpod_template
