@@ -30,7 +30,7 @@ class _RecipeListPageState extends ConsumerState<RecipeListPage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('Recipes')),
+      appBar: AppBar(title: const Text('쇼츠')),
       body: RecipeList(controller: _scrollController),
     );
   }
